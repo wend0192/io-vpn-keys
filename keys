@@ -2,12 +2,12 @@
 # profile-update-interval: 1
 # Date/Time: 2026-12-01
 # Количество: 1
-vless://53152102-e254-4671-a480-74e99d1e6212@node-r9c-h4x.userapi.co.uk:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=content.userapi.co.uk&fp=firefox&alpn=h2%2Chttp%2F1.1&type=tcp#🇳🇱Нидерланды⚡️1
-hysteria2://53152102-e254-4671-a480-74e99d1e6212@a2bt-myx.de-3.deepl-cdn.com:10443/?sni=de-3.deepl-cdn.com&alpn=h3#🇳🇱Нидерланды⚡️2
 vless://53152102-e254-4671-a480-74e99d1e6212@z5xa-geo-se.cdnvideo.network:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=geo-se.cdnvideo.network&fp=firefox&alpn=h2%2Chttp%2F1.1&type=tcp#🇸🇪Швеция⚡️1
 hysteria2://53152102-e254-4671-a480-74e99d1e6212@mmk2-oz2.se.deepl-cdn.com:40443/?sni=se.deepl-cdn.com&alpn=h3&insecure=0#🇸🇪Швеция⚡️2
 hysteria2://53152102-e254-4671-a480-74e99d1e6212@mm-x.seb.deepl-cdn.com:30443/?sni=se.deepl-cdn.com&alpn=h3&insecure=0#🇸🇪Швеция⚡️3
 vless://53152102-e254-4671-a480-74e99d1e6212@node-fck-geo-ru.cdnvideo.network:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=geo-ru.cdnvideo.network&fp=firefox&alpn=h2%2Chttp%2F1.1&type=tcp#🇸🇪Швеция⚡️4
+vless://53152102-e254-4671-a480-74e99d1e6212@node-r9c-h4x.userapi.co.uk:443?encryption=none&flow=xtls-rprx-vision&security=tls&sni=content.userapi.co.uk&fp=firefox&alpn=h2%2Chttp%2F1.1&type=tcp#🇳🇱Нидерланды⚡️1
+hysteria2://53152102-e254-4671-a480-74e99d1e6212@a2bt-myx.de-3.deepl-cdn.com:10443/?sni=de-3.deepl-cdn.com&alpn=h3#🇳🇱Нидерланды⚡️2
 vless://53152102-e254-4671-a480-74e99d1e6212@node-wz4.playercdn.cdnvideo.ru.com:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=playercdn.cdnvideo.ru.com&fp=firefox&pbk=DG904eM7xGecwV_nhjX73c-7g_fGEv8BgjbeAmTE8Bs&sid=505c94b8c65afb0a&spx=%2F&type=tcp#🇷🇺Россия⚡️1
 hysteria2://53152102-e254-4671-a480-74e99d1e6212@a2bt-myx.de-3.deepl-cdn.com:10443/?sni=de-3.deepl-cdn.com&alpn=h3&insecure=0#🇩🇪Германия⚡️1
 hysteria2://53152102-e254-4671-a480-74e99d1e6212@m1bz-hys.de-3.deepl-cdn.com:20443/?sni=de-3.deepl-cdn.com&alpn=h3&insecure=0#🇩🇪Германия⚡️2
