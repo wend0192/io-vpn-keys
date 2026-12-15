@@ -1,7 +1,7 @@
 # profile-title: keys velvet+iovpn
 # profile-update-interval: 1
 # Date/Time: 2026-12-15
-# Количество: 51
+# Количество: 50
 vless://2d41c69e-8ce7-4e00-a531-488cc7b6927e@sad.klubnika19.help:443?encryption=none&security=tls&sni=sad.klubnika19.help&fp=firefox&alpn=h2&type=xhttp&host=sad.klubnika19.help&path=%2Fsad%2Fsub%2F833516424c7e&mode=stream-up#%F0%9F%87%B8%F0%9F%87%AA%20%D0%9E%D0%B1%D1%85%D0%BE%D0%B4%20%D0%B3%D0%BB%D1%83%D1%88%D0%B8%D0%BB%D0%BE%D0%BA%20%5BXHTTP%5D%20%E2%9A%A1%EF%B8%8F
 vless://2d41c69e-8ce7-4e00-a531-488cc7b6927e@ferma.zemlyanika12.shop:8443?encryption=none&security=tls&sni=ferma.zemlyanika12.shop&fp=firefox&alpn=h2&type=xhttp&host=ferma.zemlyanika12.shop&path=%2Fferma%2Fsub%2F795551ca49d1&mode=stream-up#%F0%9F%87%B8%F0%9F%87%AA%20%D0%9E%D0%B1%D1%85%D0%BE%D0%B4%20%D0%B3%D0%BB%D1%83%D1%88%D0%B8%D0%BB%D0%BE%D0%BA%202%20%5BXHTTP%5D%20%E2%9A%A1%EF%B8%8F
 vless://2d41c69e-8ce7-4e00-a531-488cc7b6927e@teplica.klubnika20.help:443?encryption=none&security=tls&sni=teplica.klubnika20.help&fp=firefox&alpn=h2&type=xhttp&host=teplica.klubnika20.help&path=%2Fteplica%2Fsub%2Fd8c3b86e887e&mode=stream-up#%F0%9F%87%B8%F0%9F%87%AA%20%D0%9E%D0%B1%D1%85%D0%BE%D0%B4%20%D0%B3%D0%BB%D1%83%D1%88%D0%B8%D0%BB%D0%BE%D0%BA%203%20%5BXHTTP%5D%20%E2%9A%A1%EF%B8%8F
@@ -52,6 +52,6 @@ vless://2d41c69e-8ce7-4e00-a531-488cc7b6927e@212.41.28.65:443?encryption=none&se
 vless://2d41c69e-8ce7-4e00-a531-488cc7b6927e@212.41.28.65:443?encryption=none&security=tls&sni=e6aukqwz3x.j.cloudfront.hls.edgehls.net&fp=safari&alpn=h2&type=grpc&serviceName=sync.v1&mode=multi#%F0%9F%87%AB%F0%9F%87%B7%20%D0%A4%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F
 vless://2d41c69e-8ce7-4e00-a531-488cc7b6927e@212.41.28.65:443?encryption=none&security=tls&sni=ar5v3uc2o9.j.cloudfront.hls.hlsnode.net&fp=safari&alpn=h2&type=grpc&serviceName=sync.v1&mode=multi#%F0%9F%87%BA%F0%9F%87%BF%20%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD
 vless://2d41c69e-8ce7-4e00-a531-488cc7b6927e@212.41.28.65:443?encryption=none&security=tls&sni=t3rmewo1nr.j.cloudfront.hls.vodcdn-edge.net&fp=safari&alpn=h2&type=grpc&serviceName=sync.v1&mode=multi#%F0%9F%87%B3%F0%9F%87%B1%20%D0%9D%D0%B8%D0%B4%D0%B5%D1%80%D0%BB%D0%B0%D0%BD%D0%B4%D1%8B
-vless://00000000-0000-0000-0000-000000000000@127.0.0.1:443?encryption=none&security=tls&sni=example.com&fp=safari&alpn=h2&type=grpc&serviceName=sync.v1&mode=multi#пользуйся :)
+vless://00000000-0000-0000-0000-000000000000@127.0.0.1:443?encryption=none&security=tls&sni=example.com&fp=safari&alpn=h2&type=grpc&serviceName=sync.v1&mode=multi#50 cерверов пользуйся :)
 
 
